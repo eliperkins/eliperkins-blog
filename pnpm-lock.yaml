@@ -196,8 +196,8 @@ importers:
         specifier: ^16.3.0
         version: 16.4.6(next@16.4.6(@types/node@26.6.11)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@primer/octicons-react':
-        specifier: ^19.42.0
-        version: 19.42.0(react@19.3.1)
+        specifier: ^19.43.0
+        version: 19.43.0(react@19.3.1)
       '@vercel/og':
         specifier: ^1.0.3
         version: 1.0.3(@types/node@26.6.11)
@@ -1051,8 +1051,8 @@ packages:
   '@pinojs/redact@0.4.0':
     resolution: {integrity: sha512-k2ENnmBugE/rzQfEcdWHcCY+/FM3VLzH9cYEsbdsoqrvzAKRhUZeRNhAZvB8OitQJ1TBed3yqWtdjzS6wJKBwg==}
 
-  '@primer/octicons-react@19.42.0':
-    resolution: {integrity: sha512-KLGHFBK28ubfEhRf1+B4OzfLDO3ItXwqYsPAdrfOPPzN3uD2Jp7rYdE5rLkdCHCzkyjh14eH5vL0pHq8dyJmsA==}
+  '@primer/octicons-react@19.43.0':
+    resolution: {integrity: sha512-mzT4wWv69iNIyQ7ldoZlVW0SW8HwjsmghZQIhYR9Wt8u5R+35/f+Z276h8yfSL4AmWca6/zuzM+1wrcTEtW7OQ==}
     peerDependencies:
       react: '>=16.3'
 
@@ -2790,7 +2790,7 @@ snapshots:
 
   '@pinojs/redact@0.4.0': {}
 
-  '@primer/octicons-react@19.42.0(react@19.3.1)':
+  '@primer/octicons-react@19.43.0(react@19.3.1)':
     dependencies:
       react: 19.3.1
 
