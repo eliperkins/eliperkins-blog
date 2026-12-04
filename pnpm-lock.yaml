@@ -187,8 +187,8 @@ importers:
         specifier: ^0.8.0
         version: 0.8.0
       '@atproto/syntax':
-        specifier: ^0.7.9
-        version: 0.7.9
+        specifier: ^0.8.0
+        version: 0.8.0
       '@giscus/react':
         specifier: ^3.1.0
         version: 3.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -449,10 +449,6 @@ packages:
 
   '@atproto/repo@0.12.0':
     resolution: {integrity: sha512-0gJL3iIIKlsz4pKUE8B/Y+lYLsGnxpNNYzHaHSnoWkeMr+cwyYH5bh19PvHPFwKJHERQtn4gk3zv+qNkqR35gQ==}
-    engines: {node: '>=22'}
-
-  '@atproto/syntax@0.7.9':
-    resolution: {integrity: sha512-jC4JsFc2MdDS69+AuLdJo2dyI1K4UJiCn5ys77Ml8jxG6YdvcIO86jJW4gmNNALP9+VROBGE5MtbyJlUNm/LHQ==}
     engines: {node: '>=22'}
 
   '@atproto/syntax@0.8.0':
@@ -2387,11 +2383,6 @@ snapshots:
       '@atproto/lex-data': 0.1.11
       '@atproto/syntax': 0.8.0
       zod: 3.25.76
-
-  '@atproto/syntax@0.7.9':
-    dependencies:
-      iso-datestring-validator: 2.2.2
-      tslib: 2.9.1
 
   '@atproto/syntax@0.8.0':
     dependencies:
