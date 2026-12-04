@@ -181,8 +181,8 @@ importers:
   .:
     dependencies:
       '@atproto/api':
-        specifier: ^0.32.9
-        version: 0.32.9
+        specifier: ^0.32.11
+        version: 0.32.11
       '@atproto/lex':
         specifier: ^0.7.1
         version: 0.7.1
@@ -376,12 +376,16 @@ packages:
     resolution: {integrity: sha512-ecARZs4rBFY5OEr2XnsXBEx3IOgd9VGAdjiG0TUWgV6gIBIXbLm8QvMfn345yIZs99DY2q+Jbj0al/Bzuw3yBg==}
     engines: {node: '>=22'}
 
-  '@atproto/api@0.32.9':
-    resolution: {integrity: sha512-7kdYOJTKPowCE3Kti+5hwhR1NA8NNrE2Twr3EmQotAKtr1pAezA5st8OO/byGlSw9vL/bNq7uKSxK59ubSxDJg==}
+  '@atproto/api@0.32.11':
+    resolution: {integrity: sha512-6WzZiVmq3VwJMWdZ5gcuWAv6JBUXSDezcyIquF0Dlw2C4JKplh8Uf5swjclP0T3ohWkC44uKviSwEv4U7K05nQ==}
     engines: {node: '>=22'}
 
   '@atproto/common-web@0.5.20':
     resolution: {integrity: sha512-DluUg40waDOEG7EVaBreiEkNkXlJ1mUvhCrZjuXewUZj78dbmQ19nztgNcgqZ1viHOhiZ5gpH1JkykhnQNjKvA==}
+    engines: {node: '>=22'}
+
+  '@atproto/common-web@0.5.21':
+    resolution: {integrity: sha512-UGzcv/xPvvCF2skE+Hg4He9hr2cC3nhpVoZBP3EJmprg0yfd9caIkxmNiVsKnACYPwggF8ycROlaBO8UCQuGUQ==}
     engines: {node: '>=22'}
 
   '@atproto/common@0.8.13':
@@ -443,8 +447,8 @@ packages:
     engines: {node: '>=22'}
     hasBin: true
 
-  '@atproto/lexicon@0.7.22':
-    resolution: {integrity: sha512-rtQVHinp+JaxVrB15UJo2DFXpnXJ/WaFxryEFFbuefyfXdtIxmouESS47WfkT8DxfJdKBiHWLibCcQOw99adKQ==}
+  '@atproto/lexicon@0.7.23':
+    resolution: {integrity: sha512-DLglhtYsYRbY4H6y9mKc+E6bWQi7xnMoTazWNaZXLFQAvksCYPMjcZ0D+tmPlbSOu+hBL+UYHs6G1eCW6kqVvA==}
     engines: {node: '>=22'}
 
   '@atproto/repo@0.11.8':
@@ -455,12 +459,16 @@ packages:
     resolution: {integrity: sha512-jC4JsFc2MdDS69+AuLdJo2dyI1K4UJiCn5ys77Ml8jxG6YdvcIO86jJW4gmNNALP9+VROBGE5MtbyJlUNm/LHQ==}
     engines: {node: '>=22'}
 
+  '@atproto/syntax@0.8.0':
+    resolution: {integrity: sha512-CSpz8dMBY3dRiIPHtsrT6252dfn4AAHFynqhQqQoqKwht++ZD7PbGgrwfbxB5TgkkfeTz0IEOLmNh/gEgkSWDA==}
+    engines: {node: '>=22'}
+
   '@atproto/ws-client@0.2.3':
     resolution: {integrity: sha512-mtZemD8qj+bnbGVEcQ1jT4r5PaULWl0HAHnoy48C7kaZgINdlEkr56y1c9DeZ93iWsuPiH/mV4Ng6zs5jpt3CA==}
     engines: {node: '>=22'}
 
-  '@atproto/xrpc@0.8.21':
-    resolution: {integrity: sha512-s6+VJnhNk873SYJISlie6qxts135Mo0OtBLDFcsKqXmv4tGoVTr8PBD96IJE+9fsDR1w1+fSYNbd/H28rmD54A==}
+  '@atproto/xrpc@0.8.22':
+    resolution: {integrity: sha512-yT9bjzhxzUIn5cWJebWmkqp/72ke5Gap/NJMIRb89Mh0+YiXPdK61E373JP1ugy8HT3H6SM/XuO6xBnERkaBjg==}
     engines: {node: '>=22'}
 
   '@babel/helper-string-parser@7.29.14':
@@ -2264,12 +2272,12 @@ snapshots:
 
   '@atproto-labs/simple-store@0.5.2': {}
 
-  '@atproto/api@0.32.9':
+  '@atproto/api@0.32.11':
     dependencies:
-      '@atproto/common-web': 0.5.20
-      '@atproto/lexicon': 0.7.22
-      '@atproto/syntax': 0.7.9
-      '@atproto/xrpc': 0.8.21
+      '@atproto/common-web': 0.5.21
+      '@atproto/lexicon': 0.7.23
+      '@atproto/syntax': 0.8.0
+      '@atproto/xrpc': 0.8.22
       await-lock: 3.0.0
       multiformats: 13.4.2
       tlds: 1.261.0
@@ -2280,6 +2288,13 @@ snapshots:
       '@atproto/lex-data': 0.1.11
       '@atproto/lex-json': 0.1.11
       '@atproto/syntax': 0.7.9
+      zod: 3.25.76
+
+  '@atproto/common-web@0.5.21':
+    dependencies:
+      '@atproto/lex-data': 0.1.11
+      '@atproto/lex-json': 0.1.11
+      '@atproto/syntax': 0.8.0
       zod: 3.25.76
 
   '@atproto/common@0.8.13':
@@ -2413,10 +2428,10 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@atproto/lexicon@0.7.22':
+  '@atproto/lexicon@0.7.23':
     dependencies:
-      '@atproto/common-web': 0.5.20
-      '@atproto/syntax': 0.7.9
+      '@atproto/common-web': 0.5.21
+      '@atproto/syntax': 0.8.0
       multiformats: 13.4.2
       zod: 3.25.76
 
@@ -2436,6 +2451,11 @@ snapshots:
       iso-datestring-validator: 2.2.2
       tslib: 2.9.1
 
+  '@atproto/syntax@0.8.0':
+    dependencies:
+      iso-datestring-validator: 2.2.2
+      tslib: 2.9.1
+
   '@atproto/ws-client@0.2.3':
     dependencies:
       ws: 8.23.0
@@ -2443,9 +2463,9 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@atproto/xrpc@0.8.21':
+  '@atproto/xrpc@0.8.22':
     dependencies:
-      '@atproto/lexicon': 0.7.22
+      '@atproto/lexicon': 0.7.23
       zod: 3.25.76
 
   '@babel/helper-string-parser@7.29.14': {}
