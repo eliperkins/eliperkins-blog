@@ -317,8 +317,8 @@ importers:
         specifier: ^8.5.34
         version: 8.5.34
       prettier:
-        specifier: ^3.10.1
-        version: 3.10.1
+        specifier: ^3.10.2
+        version: 3.10.2
       rehype-starry-night:
         specifier: ^2.2.0
         version: 2.2.0
@@ -1891,8 +1891,8 @@ packages:
     resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
     engines: {node: ^10 || ^12 || >=14}
 
-  prettier@3.10.1:
-    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
+  prettier@3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -2258,7 +2258,7 @@ snapshots:
     dependencies:
       '@atproto/lex-document': 0.2.0
       '@atproto/lex-schema': 0.4.0
-      prettier: 3.10.1
+      prettier: 3.10.2
       ts-morph: 27.0.2
       tslib: 2.9.1
       yargs: 18.2.0
@@ -2305,7 +2305,7 @@ snapshots:
       '@atproto/lex-rpc': 0.3.2
       '@atproto/lex-schema': 0.4.0
       '@atproto/syntax': 0.8.0
-      prettier: 3.10.1
+      prettier: 3.10.2
       tslib: 2.9.1
       yargs: 18.2.0
     transitivePeerDependencies:
@@ -3678,7 +3678,7 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.2.4
 
-  prettier@3.10.1: {}
+  prettier@3.10.2: {}
 
   property-information@7.2.0: {}
 
