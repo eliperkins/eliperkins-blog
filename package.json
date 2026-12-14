@@ -71,5 +71,5 @@
     "typescript": "^7.0.2",
     "vscode-oniguruma": "^2.0.1"
   },
-  "packageManager": "pnpm@12.21.0"
+  "packageManager": "pnpm@12.29.0"
 }
