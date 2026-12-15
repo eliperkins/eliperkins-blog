@@ -212,8 +212,8 @@ importers:
         specifier: ^1.0.3
         version: 1.0.3(@types/node@26.6.12)
       '@wooorm/starry-night':
-        specifier: ^3.11.0
-        version: 3.11.0
+        specifier: ^3.12.0
+        version: 3.12.0
       date-fns:
         specifier: ^4.4.0
         version: 4.4.0
@@ -1415,8 +1415,8 @@ packages:
     resolution: {integrity: sha512-/iYJ34PDu4lty1TXdL86qHEw8viveHTllG1PWLuJX8tSFfqKL7kyVJeUORJmQ250bHB0h+alcalXUlza3c/NSA==}
     engines: {node: '>=22'}
 
-  '@wooorm/starry-night@3.11.0':
-    resolution: {integrity: sha512-xs0DlS8BYDIoLIYAezO+XRSPPUjeVhAwHWbOno/p16S4Ik63JRfHFjfkHO1wJwQ8r0Cq6leGuWqHKpH7G1BS6g==}
+  '@wooorm/starry-night@3.12.0':
+    resolution: {integrity: sha512-R32ygJ/IsIFo4snzQDVM/TDsd7yxXb12PlDpmIvyoKCmcl6PBLXLS4ko5rgYBE9uMgSHdGb+FYG8xX7zuFJ6FA==}
 
   ansi-regex@6.6.0:
     resolution: {integrity: sha512-XZ5apbzreCbXSKwPjJstu8R0zOi247w3XYwWxtwBXgpZrCyc1Ka7p9/xY0A9/diMewmHbEKz+FIraWaEWjlN5g==}
@@ -3097,7 +3097,7 @@ snapshots:
     transitivePeerDependencies:
       - '@types/node'
 
-  '@wooorm/starry-night@3.11.0':
+  '@wooorm/starry-night@3.12.0':
     dependencies:
       '@types/hast': 3.0.5
       import-meta-resolve: 4.2.0
@@ -3871,7 +3871,7 @@ snapshots:
   rehype-starry-night@2.2.0:
     dependencies:
       '@types/hast': 3.0.5
-      '@wooorm/starry-night': 3.11.0
+      '@wooorm/starry-night': 3.12.0
       hast-util-to-string: 3.0.1
       levenshtein-edit-distance: 3.0.1
       unist-util-visit-parents: 6.1.0
