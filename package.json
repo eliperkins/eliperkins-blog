@@ -67,7 +67,7 @@
     "rehype-starry-night": "^2.2.0",
     "schema-dts": "^2.1.0",
     "tailwindcss": "^4.3.5",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2",
     "vscode-oniguruma": "^2.0.1"
   },
