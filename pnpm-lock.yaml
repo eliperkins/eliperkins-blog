@@ -191,8 +191,8 @@ importers:
   .:
     dependencies:
       '@atproto/api':
-        specifier: ^0.34.0
-        version: 0.34.0
+        specifier: ^0.34.1
+        version: 0.34.1
       '@atproto/lex':
         specifier: ^0.8.3
         version: 0.8.3
@@ -386,8 +386,8 @@ packages:
     resolution: {integrity: sha512-ecARZs4rBFY5OEr2XnsXBEx3IOgd9VGAdjiG0TUWgV6gIBIXbLm8QvMfn345yIZs99DY2q+Jbj0al/Bzuw3yBg==}
     engines: {node: '>=22'}
 
-  '@atproto/api@0.34.0':
-    resolution: {integrity: sha512-z5s0xuB6CsN2UmWv9s7ECJXC+QfnADmNuYCqOJNlkQeYcLGnpBygMC/ZjtvuwD5Pnf9N42T/VTpw4N1GoV0qRA==}
+  '@atproto/api@0.34.1':
+    resolution: {integrity: sha512-CMgPMOaICWVh4d1qCnguuHKxtb6Phkqz5DdJ86yrapHpH9ET+z6exFGceR/rFGx4uL4zdG2I8m/LSB3DToak4A==}
     engines: {node: '>=22'}
 
   '@atproto/car@0.1.1':
@@ -2300,7 +2300,7 @@ snapshots:
 
   '@atproto-labs/simple-store@0.5.2': {}
 
-  '@atproto/api@0.34.0':
+  '@atproto/api@0.34.1':
     dependencies:
       '@atproto/common-web': 0.5.22
       '@atproto/lexicon': 0.7.24
