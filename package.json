@@ -60,7 +60,7 @@
     "globals": "^17.15.0",
     "hast": "^1.0.0",
     "mdast-util-to-string": "^4.0.0",
-    "oxlint": "^1.98.0",
+    "oxlint": "^1.99.0",
     "oxlint-tsgolint": "^7.1.2000",
     "postcss": "^8.5.35",
     "prettier": "^3.10.3",
